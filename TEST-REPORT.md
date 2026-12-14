@@ -1,5 +1,4 @@
-# 0.99.2 検証結果
-- Node.js: HTMLインラインJS、ranking.js、sw.js 構文チェック合格。
-- Playwright Chromium 390×844、外部通信遮断・時間加速: 103/104/105期の初期AUTO HEART、設定変更、完走、FEVERラベル出現、レポート横軸と表の区間名、リトライ設定保持を確認。pageerror 0件。各期2回のテスト実行（後半は追加アサーションあり）。
-- FEVERラベルの目視、実機、実Supabase、PWA更新、攻略操作・スコア比較は未検証。
-- SQL・ランキング条件・計算式は変更なし。
+# 0.99.3 検証
+- JavaScript構文チェック（HTML内、ranking.js、sw.js）合格。
+- 3期のFEVER判定条件を維持し、グラフ内文字をMOOD値の右隣の共通HTML要素に移動。
+- Playwright設定保持・FEVERテストは実行したがタイムアウトし、合格未確認。実機・通信・PWA未検証。

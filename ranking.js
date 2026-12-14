@@ -1,5 +1,5 @@
 function rankErrorMessage(e){return e instanceof TypeError?'通信に失敗しました。インターネット接続を確認して再試行してください。':e.message;}
-const rankingClientVersion='0.99.2';
+const rankingClientVersion='0.99.3';
 const rankSeason='0.24.5';
 let rankEra='103',rankResult=null;
 const rankCfg=window.RANKING_CONFIG||{};
