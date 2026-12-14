@@ -1,4 +1,2 @@
-# 0.99.3 検証
-- JavaScript構文チェック（HTML内、ranking.js、sw.js）合格。
-- 3期のFEVER判定条件を維持し、グラフ内文字をMOOD値の右隣の共通HTML要素に移動。
-- Playwright設定保持・FEVERテストは実行したがタイムアウトし、合格未確認。実機・通信・PWA未検証。
+# 1.0.0 検証
+0.99.3 更新ZIPを基に作成。Node構文チェック（HTML内JS、ranking.js、sw.js）合格。Chromium時間加速・外部通信遮断で103/104/105各1回の完走・レポート・リトライ合格、pageerrorなし。390/1280pxでタイトル・説明・ランキングへの遷移、Issuesリンク、説明画面横幅を確認。実Supabase通信、実機、PWA更新、Issues有効化、権利許諾は未確認。既存ランキングは変更していない。
