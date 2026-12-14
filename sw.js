@@ -1,4 +1,4 @@
-const CACHE='sukusute-0.26.1';
+const CACHE='sukusute-0.27.0';
 const ASSETS=['./','./index.html','./ranking.js','./ranking-config.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('sukusute-')&&k!==CACHE).map(k=>caches.delete(k))))));
