@@ -1,6 +1,6 @@
-# Ver.0.99.0 検証結果
-- Node.js 構文検査：HTML内スクリプト、ranking.js、sw.js 合格。
-- Chromium / Playwright、390×844：103・104・105期それぞれ開始、完走、レポート表示、リザルト復帰、リトライ画面への遷移を確認。ページ例外なし。
-- set_content と RAF 加速を使用。外部通信を遮断。105期はAUTO WAIT解除。攻略操作・実時間精度は未検証。
-- 実Supabase通信、不正登録拒否、PWAのキャッシュ更新、実端末は未検証。キャッシュが認証エラーの原因だったかは未確定。
-- SQL、計算、既存記録キーは変更なし。
+# Ver.0.99.1 テスト結果
+- Node --check: HTML内JS、ranking.js、sw.js 合格。
+- Playwright Chromium 390×844、時間加速、外部通信遮断: 103/104/105期の完走・レポート・リトライ各2回合格、pageerrorなし。
+- 2回目は各期のAUTO HEART初期値と反転後のリトライ保持、105期AUTO WAIT OFF保持をassertで確認。
+- FEVERラベルの実画面、実Supabase通信、PWA更新、攻略操作、実サーバ不正拒否は未検証。
+- AUTO HEART計算処理は変更せず、ガイドの断定を修正。
